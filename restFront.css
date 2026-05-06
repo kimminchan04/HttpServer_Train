@@ -1,0 +1,69 @@
+a {
+    color: blue; text-decoration: none;
+}
+nav {
+    display: flex;
+    border-bottom: solid darkgray 2px;
+}
+nav li {
+    padding: 20px; 
+    text-align: center;
+    list-style: none;
+}
+nav li:hover {
+    color: white;
+    background-color: darkblue;
+}
+div {
+    margin: 10px;
+}
+#list {
+    margin-top: 20px;
+}
+span {
+    margin-right: 10px;
+}
+#text {
+    margin-top: 20px;
+    margin-left: 15px;
+}
+#content {
+    width: 150px;
+    height: 300px;
+    font-size: 15px;
+}
+#pdiv {
+    display: flex;
+    flex-direction: column;
+    width: 150px;
+    margin-top: 20px;
+}
+input {
+    width: 150px;
+}
+#pbutton {
+    margin-left: 100px;
+    margin-top: 10px;
+}
+#plist div {
+    width: 70%;
+    display: grid;
+    grid-template-columns: 3fr 10fr 1fr;
+    border: solid darkgray 2px;
+    padding: 10px;
+}
+b {
+    padding-top: 15px;
+    border-right: solid darkgray 2px;
+}
+p {
+    padding-left: 10px;
+}
+#list div {
+    border-bottom: solid darkgray 2px;
+    padding-bottom: 5px;
+    width: 150px;
+}
+#login_nav {
+    margin-left: auto;
+}

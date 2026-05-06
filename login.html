@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Cookie Session</title>
+        <link rel="stylesheet" href="./restFront.css">
+    </head>
+    <body>
+        <nav>
+            <a href="/">
+                <li>Home</li>
+            </a>
+            <a href="/about">
+                <li>About</li>
+            </a>
+            <a href="/login" id="login_nav">
+                <li>Login</li>
+            </a>
+        </nav>
+        <form id="login_form">
+            <input id="login_name" name="name" placeholder="Username">
+            <button id="login">Login</button>
+        </form>
+        <p id="welcome"></p>
+        <script src="https://unpkg.com/axios/dist/axios.min.js"></script>
+        <script src="./restFront.js"></script>
+    </body>
+</html>
