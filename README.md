@@ -1,7 +1,7 @@
 # HttpServer_Train
 
 Node.js **내장 `http` 모듈**만으로 REST API 서버와 간단한 프론트엔드를 구현한 학습 프로젝트입니다.  
-Express 없이 HTTP 메서드·URL·세션·쿠키를 직접 처리합니다.
+Express 없이 HTTP 메서드, URL, 세션, 쿠키를 직접 처리합니다.
 
 ## 주요 기능
 
@@ -30,17 +30,6 @@ HttpServer_Train/
 └── about.html        # About 페이지
 ```
 
-## 실행 방법
-
-```bash
-node restServer.js
-```
-
-- 서버: [http://localhost:8082](http://localhost:8082)
-- 콘솔: `8082 Port Server Waiting`
-
-`restFront.html`을 브라우저에서 열거나, 서버의 `/` 경로로 접속합니다.
-
 ## API 엔드포인트
 
 | Method | URL | 설명 |
@@ -57,14 +46,3 @@ node restServer.js
 | PUT | `/user/:id` | 사용자 수정 |
 | DELETE | `/user/:id` | 사용자 삭제 |
 | DELETE | `/post/:id` | 게시글 삭제 |
-
-## 데이터 저장
-
-- 사용자·게시글·세션은 **메모리 객체**에 저장됩니다.
-- 서버 재시작 시 데이터가 초기화됩니다.
-
-## 학습 포인트
-
-- HTTP 요청/응답 직접 처리 (`req.method`, `req.url`, `req.on('data')`)
-- Cookie 파싱 및 `Set-Cookie` 헤더
-- RESTful URL 설계 (GET/POST/PUT/DELETE)
